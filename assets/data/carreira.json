@@ -1,0 +1,145 @@
+{
+  "seo": {
+    "title": "Pedro Nunes | Mapa de Carreira em Tecnologia",
+    "description": "Mapa de carreira de Pedro Nunes, com objetivos profissionais, trilha de aprendizagem, habilidades, idiomas e contatos.",
+    "author": "Pedro Nunes",
+    "canonicalUrl": "https://exemplo.com/mapa-de-carreira/"
+  },
+  "profile": {
+    "name": "Pedro Nunes",
+    "headline": "Desenvolvedor Full-Stack e Gestão de TI",
+    "photo": "assets/images/PEDRO NUNES.jpg",
+    "photoAlt": "Foto profissional de Pedro Nunes",
+    "summary": "Sou profissional na área de Tecnologia da Informação, com foco em desenvolvimento de software, resolução de problemas e evolução contínua para atuar em projetos de tecnologia. Atuo no desenvolvimento do projeto Aquamarine, uma solução baseada em IoT e Inteligência Artificial para monitoramento e detecção inteligente de vazamentos de água, contribuindo nas áreas de desenvolvimento Full Stack, UX/UI Design e Prototipação.",
+    "cvUrl": "docs/curriculo-Pedro Nunes.pdf"
+  },
+  "contacts": [
+    {
+      "label": "pedronunesdasilva22@gmail.com",
+      "url": "mailto:pedronunesdasilva22@gmail.com"
+    },
+    {
+      "label": "linkedin.com/in/pedro-nunes-dev",
+      "url": "https://www.linkedin.com/in/pedro-nunes-dev"
+    },
+    {
+      "label": "github.com/Pedro-Nunes-dev",
+      "url": "https://github.com/Pedro-Nunes-dev"
+    }
+  ],
+  "careerSteps": [
+    {
+      "title": "Analista de Dados Júnior",
+      "description": "Coletar, tratar e analisar dados para gerar insights, criar relatórios e apoiar a tomada de decisões com boas práticas de análise e comunicação",
+      "softSkills": [
+        "Pensamento analítico e atenção aos detalhes.",
+        "Comunicação clara para compartilhar resultados.",
+        "Proatividade para aprender e resolver problemas."
+      ],
+      "roadmap": [
+        "Banco de Dados",
+        "SQL",
+        "Python",
+        "Pandas e NumPy",
+        "Power BI"
+      ]
+    },
+    {
+      "title": "Engenheiro de Dados Júnior",
+      "description": "Projetar, construir e manter pipelines e arquiteturas de dados escaláveis, garantindo qualidade, disponibilidade e eficiência para suportar análises e aplicações.",
+      "softSkills": [
+        "Pensamento analítico para resolver problemas complexos de dados.",
+        "Colaboração para trabalhar com equipes de dados, produto e engenharia.",
+        "Proatividade para automatizar processos e melhorar a confiabilidade dos sistemas."
+      ],
+      "roadmap": [
+        "SQL avançado",
+        "Linux e Command Line",
+        "PySpark",
+        "Apache Spark",
+        "Data Warehousing"
+      ]
+    },
+    {
+      "title": "Engenheiro de Dados Pleno",
+      "description": "Atuar com autonomia no desenvolvimento e manutenção de pipelines e arquiteturas de dados, garantindo escalabilidade, qualidade e eficiência para atender às necessidades do negócio.",
+      "softSkills": [
+        "Responsabilidade sobre entregas e melhoria contínua dos processos.",
+        "Comunicação clara para alinhar requisitos com diferentes equipes.",
+        "Capacidade de analisar problemas e propor soluções escaláveis."
+      ],
+      "roadmap": [
+        "Python avançado",
+        "SQL avançado",
+        "ETL e ELT",
+        "Cloud (AWS, Azure ou GCP)",
+        "Kafka e Streaming de Dados"
+      ]
+    },
+    {
+      "title": "Engenheiro de Dados Sênior",
+      "description": "Liderar decisões técnicas, projetar arquiteturas de dados escaláveis e garantir a confiabilidade, segurança e eficiência das plataformas de dados da organização.",
+      "softSkills": [
+        "Liderança técnica e capacidade de mentorar outros profissionais.",
+        "Comunicação clara para alinhar soluções com diferentes áreas do negócio.",
+        "Visão estratégica para tomar decisões e propor melhorias de longo prazo."
+      ],
+      "roadmap": [
+        "Arquitetura de Dados",
+        "Apache Airflow",
+        "Docker e Kubernetes",
+        "CI/CD",
+        "Segurança e Governança de Dados",
+        "Otimização de Performance"
+      ]
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "Frontend",
+      "skills": [
+        {
+          "name": "HTML, CSS e JavaScript",
+          "level": 80
+        },
+        {
+          "name": "React",
+          "level": 80
+        }
+      ]
+    },
+    {
+      "title": "Backend e dados",
+      "skills": [
+        {
+          "name": "Node.js e APIs",
+          "level": 50
+        },
+        {
+          "name": "SQL",
+          "level": 75
+        }
+      ]
+    }
+  ],
+  "otherSkills": [
+    "Git/Git Hub",
+    "Comunicação",
+    "Excel Avançado",
+    "Clean Code"
+  ],
+  "languages": [
+    {
+      "name": "Português",
+      "level": "Nativo"
+    },
+    {
+      "name": "Inglês",
+      "level": "Intermediário/Avançado"
+    },
+    {
+      "name": "Espanhol",
+      "level": "Básico"
+    }
+  ]
+}
